@@ -64,3 +64,8 @@ the ownership evidence the AI-slop review evaluates (see
 Describe three things, briefly: the problem (with issue link), why this approach
 solves it, and what changed. See
 [`PULL_REQUEST_TEMPLATE.md`](.github/PULL_REQUEST_TEMPLATE.md).
+
+## Pushing to the fork
+
+After verifying each local change, commit only the changes for the current task
+and push them to `origin/main`. Keep unrelated commits out of the push.
